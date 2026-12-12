@@ -87,14 +87,22 @@ document.querySelectorAll('[data-collapsible-list]').forEach((list, listIndex) =
   moreButton.type = 'button';
   moreButton.setAttribute('aria-controls', listId);
   moreButton.setAttribute('aria-expanded', 'false');
-  moreButton.innerHTML = `<span>${list.dataset.moreLabel || 'More'}</span><i class="material-symbols-outlined" aria-hidden="true">keyboard_double_arrow_down</i>`;
+  const moreLabel = list.dataset.moreLabel || 'More';
+  const fewerLabel = moreLabel.replace(/^More\b/i, 'Fewer');
+
+  function renderListToggle(expanded) {
+    moreButton.setAttribute('aria-expanded', String(expanded));
+    moreButton.innerHTML = `<span>${expanded ? fewerLabel : moreLabel}</span><i class="material-symbols-outlined" aria-hidden="true">${expanded ? 'keyboard_double_arrow_up' : 'keyboard_double_arrow_down'}</i>`;
+  }
+
+  renderListToggle(false);
 
   moreButton.addEventListener('click', () => {
+    const expanded = moreButton.getAttribute('aria-expanded') === 'true';
     hiddenItems.forEach((item) => {
-      item.hidden = false;
+      item.hidden = !expanded;
     });
-    moreButton.setAttribute('aria-expanded', 'true');
-    moreButton.remove();
+    renderListToggle(!expanded);
   });
 
   list.insertAdjacentElement('afterend', moreButton);
