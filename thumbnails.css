@@ -37,6 +37,18 @@
   transition: transform 0.35s ease, filter 0.25s ease;
 }
 
+.index-list figure.transparent-project-thumb {
+  background: transparent;
+}
+
+.index-list figure.transparent-project-thumb img {
+  object-fit: contain;
+}
+
+html[data-theme="dark"] .index-list figure.transparent-project-thumb img {
+  filter: none;
+}
+
 .index-list > a:hover figure,
 .index-list > a:focus-visible figure {
   opacity: 1;
