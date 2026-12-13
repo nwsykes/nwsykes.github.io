@@ -121,6 +121,7 @@
 
 .video-description {
   max-width: 650px;
+  padding-top: 28px;
   color: var(--muted);
   font-family: var(--sans);
   font-size: clamp(18px, 1.8vw, 25px);
@@ -165,6 +166,10 @@
 
   .video-context-heading {
     margin-bottom: 18px;
+  }
+
+  .video-description {
+    padding-top: 0;
   }
 }
 

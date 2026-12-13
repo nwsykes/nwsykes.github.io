@@ -92,17 +92,18 @@ document.querySelectorAll('[data-collapsible-list]').forEach((list, listIndex) =
 
   function renderListToggle(expanded) {
     moreButton.setAttribute('aria-expanded', String(expanded));
-    moreButton.innerHTML = `<span>${expanded ? fewerLabel : moreLabel}</span><i class="material-symbols-outlined" aria-hidden="true">${expanded ? 'keyboard_double_arrow_up' : 'keyboard_double_arrow_down'}</i>`;
+    moreButton.innerHTML = `<i class="material-symbols-outlined" aria-hidden="true">${expanded ? 'keyboard_double_arrow_up' : 'keyboard_double_arrow_down'}</i><span>${expanded ? fewerLabel : moreLabel}</span>`;
   }
 
   renderListToggle(false);
 
   moreButton.addEventListener('click', () => {
     const expanded = moreButton.getAttribute('aria-expanded') === 'true';
+    const nextExpanded = !expanded;
     hiddenItems.forEach((item) => {
-      item.hidden = !expanded;
+      item.hidden = !nextExpanded;
     });
-    renderListToggle(!expanded);
+    renderListToggle(nextExpanded);
   });
 
   list.insertAdjacentElement('afterend', moreButton);

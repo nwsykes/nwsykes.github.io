@@ -702,7 +702,8 @@
   min-height: 56px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 8px;
   padding: 0 20px 0 0;
   border: 0;
   border-bottom: 0;
@@ -725,9 +726,14 @@
   transition: transform .2s ease;
 }
 
-.index-more:hover i,
-.index-more:focus-visible i {
+.index-more[aria-expanded="false"]:hover i,
+.index-more[aria-expanded="false"]:focus-visible i {
   transform: translateY(4px);
+}
+
+.index-more[aria-expanded="true"]:hover i,
+.index-more[aria-expanded="true"]:focus-visible i {
+  transform: translateY(-4px);
 }
 
 .index-more:focus-visible {
