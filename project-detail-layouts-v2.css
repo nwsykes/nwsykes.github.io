@@ -156,11 +156,19 @@
   justify-content: flex-start;
 }
 
+.sunday-sketches-page .project-samples-stack figure {
+  background: #fff;
+}
+
 .project-samples-stack img,
 .object-timeline-visual img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+html[data-theme="dark"] .sunday-sketches-page .project-samples-stack img {
+  filter: none;
 }
 
 .object-timeline {

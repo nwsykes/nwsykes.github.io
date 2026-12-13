@@ -3,6 +3,10 @@
   border-bottom: 0;
 }
 
+.insights-page .project-summary {
+  font-family: var(--sans);
+}
+
 .insights-editorial {
   padding: 0 0 112px;
 }
