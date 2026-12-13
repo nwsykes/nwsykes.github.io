@@ -305,6 +305,16 @@
   grid-row: 1;
 }
 
+.index-list > a.patent-unlinked {
+  cursor: default;
+}
+
+.index-list > a.patent-unlinked:hover {
+  padding-left: 0;
+  background: transparent;
+  color: inherit;
+}
+
 .patent-list {
   border-top: 1px solid var(--ink);
 }
