@@ -33,11 +33,11 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: 66px;
-  width: 2px;
-  background: var(--muted);
+  left: 65px;
+  width: 3px;
+  background: var(--accent);
   content: "";
-  opacity: 0.8;
+  opacity: 0.7;
 }
 
 .object-recognition-page .object-timeline-row:first-of-type .object-timeline-marker::before {
@@ -51,10 +51,10 @@
 .object-recognition-page .object-timeline-marker i {
   position: absolute;
   top: 50%;
-  left: 57px;
-  width: 20px;
-  height: 20px;
-  border: 3px solid var(--muted);
+  left: 51px;
+  width: 32px;
+  height: 32px;
+  border: 4px solid var(--accent);
   border-radius: 50%;
   background: var(--bg);
   transform: translateY(-50%);
@@ -62,19 +62,31 @@
 
 .object-recognition-page .object-timeline-marker i::after {
   position: absolute;
-  inset: 4px;
+  inset: 6px;
   border-radius: 50%;
-  background: var(--muted);
+  background: var(--accent);
+  content: "";
+}
+
+.object-recognition-page .object-timeline-row:not(:last-child) .object-timeline-marker::after {
+  position: absolute;
+  bottom: -1px;
+  left: 58px;
+  width: 0;
+  height: 0;
+  border-top: 11px solid var(--accent);
+  border-right: 6px solid transparent;
+  border-left: 6px solid transparent;
   content: "";
 }
 
 .object-recognition-page .object-timeline-marker span {
   position: absolute;
   top: 50%;
-  right: 32px;
-  color: var(--muted);
-  font-size: clamp(12px, 0.9vw, 15px);
-  font-weight: 800;
+  right: 45px;
+  color: var(--accent);
+  font-size: clamp(16px, 1.15vw, 20px);
+  font-weight: 900;
   transform: translateY(-50%);
 }
 
@@ -111,12 +123,12 @@
 .object-recognition-page .object-timeline-visual img,
 .object-recognition-page .object-timeline-row:first-of-type .object-timeline-visual img {
   display: block;
-  width: 109%;
-  max-width: none;
+  width: 100%;
+  max-width: 100%;
   height: auto;
   flex: none;
   filter: none !important;
-  transform: translateX(-7.5%);
+  transform: none;
 }
 
 @media (max-width: 980px) {
@@ -144,17 +156,21 @@
   }
 
   .object-recognition-page .object-timeline-marker::before {
-    left: 48px;
+    left: 47px;
   }
 
   .object-recognition-page .object-timeline-marker i {
     top: 18px;
-    left: 39px;
+    left: 33px;
   }
 
   .object-recognition-page .object-timeline-marker span {
     top: 18px;
-    right: 22px;
+    right: 38px;
+  }
+
+  .object-recognition-page .object-timeline-row:not(:last-child) .object-timeline-marker::after {
+    left: 40px;
   }
 
   .object-recognition-page .object-timeline-row:first-of-type .object-timeline-marker::before {
@@ -184,7 +200,7 @@
   .object-recognition-page .object-timeline-row:first-of-type .object-timeline-visual img {
     width: 820px;
     min-width: 820px;
-    transform: translateX(-58px);
+    transform: none;
   }
 }
 
@@ -204,16 +220,20 @@
   }
 
   .object-recognition-page .object-timeline-marker::before {
-    left: 50px;
+    left: 49px;
   }
 
   .object-recognition-page .object-timeline-marker i {
-    left: 41px;
+    left: 35px;
   }
 
   .object-recognition-page .object-timeline-marker span {
-    right: 23px;
-    font-size: 10px;
+    right: 36px;
+    font-size: 14px;
+  }
+
+  .object-recognition-page .object-timeline-row:not(:last-child) .object-timeline-marker::after {
+    left: 42px;
   }
 
   .object-recognition-page .object-timeline-copy h2,
