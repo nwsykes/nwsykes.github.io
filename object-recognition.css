@@ -35,7 +35,7 @@
   bottom: 0;
   left: 65px;
   width: 3px;
-  background: var(--accent);
+  background: var(--ink);
   content: "";
   opacity: 0.7;
 }
@@ -54,7 +54,7 @@
   left: 51px;
   width: 32px;
   height: 32px;
-  border: 4px solid var(--accent);
+  border: 4px solid var(--ink);
   border-radius: 50%;
   background: var(--bg);
   transform: translateY(-50%);
@@ -64,17 +64,17 @@
   position: absolute;
   inset: 6px;
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--ink);
   content: "";
 }
 
 .object-recognition-page .object-timeline-row:not(:last-child) .object-timeline-marker::after {
   position: absolute;
   bottom: -1px;
-  left: 58px;
+  left: 66px;
   width: 0;
   height: 0;
-  border-top: 11px solid var(--accent);
+  border-top: 11px solid var(--ink);
   border-right: 6px solid transparent;
   border-left: 6px solid transparent;
   content: "";
@@ -84,7 +84,7 @@
   position: absolute;
   top: 50%;
   right: 45px;
-  color: var(--accent);
+  color: var(--ink);
   font-size: clamp(16px, 1.15vw, 20px);
   font-weight: 900;
   transform: translateY(-50%);
@@ -170,7 +170,7 @@
   }
 
   .object-recognition-page .object-timeline-row:not(:last-child) .object-timeline-marker::after {
-    left: 40px;
+    left: 48px;
   }
 
   .object-recognition-page .object-timeline-row:first-of-type .object-timeline-marker::before {
@@ -233,7 +233,7 @@
   }
 
   .object-recognition-page .object-timeline-row:not(:last-child) .object-timeline-marker::after {
-    left: 42px;
+    left: 50px;
   }
 
   .object-recognition-page .object-timeline-copy h2,
