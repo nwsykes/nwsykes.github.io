@@ -411,13 +411,17 @@
   font-weight: 800;
 }
 
-.education-summary > a {
-  width: fit-content;
-  margin-top: 5px;
+.education-summary > a,
+.connect-links a {
   color: var(--accent);
   font-size: 9px;
   font-weight: 800;
   text-transform: uppercase;
+}
+
+.education-summary > a {
+  width: fit-content;
+  margin-top: 5px;
 }
 
 @media (max-width: 1050px) and (min-width: 901px) {
