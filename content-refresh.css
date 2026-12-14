@@ -758,3 +758,17 @@ html[data-theme="dark"] .index-list img.insights-list-thumb {
   object-fit: contain;
   background: transparent;
 }
+
+.index-list figure.transparent-preview {
+  background: transparent;
+  box-shadow: none;
+}
+
+.index-list figure.transparent-preview img {
+  object-fit: contain;
+  background: transparent;
+}
+
+html[data-theme="dark"] .index-list figure.transparent-preview img {
+  filter: none;
+}
