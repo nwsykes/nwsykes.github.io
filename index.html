@@ -15,7 +15,7 @@
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="thumbnails.css?v=transparent-project-thumbs-v2" />
     <link rel="stylesheet" href="hero-centered.css" />
-<link rel="stylesheet" href="content-refresh.css?v=transparent-video-thumbs-v2" />
+<link rel="stylesheet" href="content-refresh.css?v=resume-viewer-v1" />
   </head>
   <body>
     <header class="site-header shell">
@@ -125,7 +125,7 @@
               <div><dt>Connect</dt><dd class="connect-links"><a href="https://www.linkedin.com/in/nwsykes/" target="_blank" rel="noreferrer">LinkedIn ↗</a> · <a href="https://www.instagram.com/nwsykes/" target="_blank" rel="noreferrer">Instagram ↗</a> · <a href="https://x.com/nwsykes" target="_blank" rel="noreferrer">X ↗</a></dd></div>
             </dl>
           </div>
-          <a class="resume-sheet" href="assets/NickSykesResume.pdf" download="NickSykesResume.pdf" aria-label="Download Nick Sykes resume"><img src="assets/NickSykesResume.png" alt="Nick Sykes resume preview, updated March 2026" /></a>
+          <button class="resume-sheet" type="button" data-resume-viewer-open aria-haspopup="dialog" aria-controls="resume-viewer" aria-label="Open full-screen resume viewer"><img src="assets/NickSykesResume.png" alt="Nick Sykes resume preview, updated March 2026" /></button>
         </div>
       </section>
 
@@ -149,10 +149,25 @@
       </section>
     </main>
 
+    <dialog class="resume-viewer" id="resume-viewer" aria-labelledby="resume-viewer-title">
+      <div class="resume-viewer-shell">
+        <header class="resume-viewer-toolbar">
+          <h2 id="resume-viewer-title">Nick Sykes Resume</h2>
+          <div class="resume-viewer-actions">
+            <a class="resume-viewer-download" href="assets/NickSykesResume.pdf" download="NickSykesResume.pdf">Download <span aria-hidden="true">↓</span></a>
+            <button class="resume-viewer-close" type="button" data-resume-viewer-close aria-label="Close resume viewer">Close <span aria-hidden="true">×</span></button>
+          </div>
+        </header>
+        <div class="resume-viewer-canvas" data-resume-zoom-surface>
+          <img src="assets/NickSykesResume.png" alt="Nick Sykes resume" data-resume-zoom-image draggable="false" />
+        </div>
+      </div>
+    </dialog>
+
     <footer class="site-footer shell">
       <p>Nick Sykes / <span data-year>2026</span></p>
       <a class="back-to-top" href="#top">Back to top ↑</a>
     </footer>
-    <script src="app.js?v=collapsible-chevron-left-v2"></script>
+    <script src="app.js?v=resume-viewer-v1"></script>
   </body>
 </html>

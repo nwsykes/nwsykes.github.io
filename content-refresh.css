@@ -772,3 +772,164 @@ html[data-theme="dark"] .index-list img.insights-list-thumb {
 html[data-theme="dark"] .index-list figure.transparent-preview img {
   filter: none;
 }
+
+/* Keep the preview paper-white in both themes. */
+.resume-sheet {
+  width: 100%;
+  border: 0;
+  background: #fff;
+  color: inherit;
+  cursor: zoom-in;
+  font: inherit;
+  text-align: initial;
+}
+
+.resume-sheet img,
+html[data-theme="dark"] .resume-sheet img {
+  display: block;
+  background: #fff;
+  filter: none;
+}
+
+.resume-sheet:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 5px;
+}
+
+.resume-viewer {
+  inset: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #111317;
+  color: #f2f5fa;
+  overflow: hidden;
+}
+
+.resume-viewer::backdrop {
+  background: rgba(0, 0, 0, .86);
+}
+
+.resume-viewer-shell {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+}
+
+.resume-viewer-toolbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 68px;
+  padding: 12px 20px;
+  border-bottom: 1px solid #343943;
+  background: #111317;
+}
+
+.resume-viewer-toolbar h2 {
+  margin: 0;
+  color: #f2f5fa;
+  font-size: 14px;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.resume-viewer-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resume-viewer-download,
+.resume-viewer-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid #4b5360;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.resume-viewer-download {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.resume-viewer-download:focus-visible,
+.resume-viewer-close:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.resume-viewer-canvas {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 20px;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.resume-viewer-canvas.is-dragging {
+  cursor: grabbing;
+}
+
+.resume-viewer-canvas img,
+html[data-theme="dark"] .resume-viewer-canvas img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+  filter: none;
+  transform-origin: center;
+  will-change: transform;
+}
+
+body.resume-viewer-open {
+  overflow: hidden;
+}
+
+@media (max-width: 620px) {
+  .resume-viewer-toolbar {
+    min-height: 60px;
+    padding: 9px 10px;
+  }
+
+  .resume-viewer-toolbar h2 {
+    font-size: 11px;
+  }
+
+  .resume-viewer-download,
+  .resume-viewer-close {
+    min-height: 40px;
+    padding: 0 11px;
+    font-size: 10px;
+  }
+
+  .resume-viewer-canvas {
+    padding: 8px;
+  }
+}
