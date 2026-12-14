@@ -407,13 +407,34 @@
 
 .education-summary {
   display: grid;
-  gap: 7px;
+  gap: 10px;
 }
 
-.education-summary span {
+.education-summary > span {
   display: block;
   color: var(--muted);
   line-height: 1.45;
+}
+
+.education-summary .education-entry {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.education-entry img,
+html[data-theme="dark"] .education-entry img {
+  width: 34px;
+  height: 34px;
+  border-radius: 3px;
+  object-fit: cover;
+  background: #fff;
+  filter: none;
+}
+
+.education-entry > span {
+  min-width: 0;
 }
 
 .education-summary strong {
@@ -432,6 +453,27 @@
 .education-summary > a {
   width: fit-content;
   margin-top: 5px;
+}
+
+.primary-action {
+  transition: background-color .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.primary-action span {
+  transition: transform .2s ease;
+}
+
+.primary-action:hover,
+.primary-action:focus-visible {
+  background: var(--ink);
+  color: var(--bg);
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--ink) 18%, transparent);
+  transform: translateY(-2px);
+}
+
+.primary-action:hover span,
+.primary-action:focus-visible span {
+  transform: translateY(3px);
 }
 
 @media (max-width: 1050px) and (min-width: 901px) {

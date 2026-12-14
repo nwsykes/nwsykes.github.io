@@ -50,8 +50,16 @@
   transform-origin: center;
 }
 
-.index-list figure.thumbnail-zoom--roadmap img {
-  transform: scale(1.2);
+.index-list figure.thumbnail-zoom--roadmap-desktop img {
+  transform: scale(1.13);
+}
+
+.index-list figure.thumbnail-zoom--roadmap-mobile img {
+  transform: translateX(-5%) scale(1.2);
+}
+
+.index-list figure.thumbnail-zoom--online-admin img {
+  transform: scale(1.34);
 }
 
 .index-list > a:hover figure.thumbnail-zoom img,
@@ -59,9 +67,19 @@
   transform: scale(1.19);
 }
 
-.index-list > a:hover figure.thumbnail-zoom--roadmap img,
-.index-list > a:focus-visible figure.thumbnail-zoom--roadmap img {
-  transform: scale(1.25);
+.index-list > a:hover figure.thumbnail-zoom--roadmap-desktop img,
+.index-list > a:focus-visible figure.thumbnail-zoom--roadmap-desktop img {
+  transform: scale(1.18);
+}
+
+.index-list > a:hover figure.thumbnail-zoom--roadmap-mobile img,
+.index-list > a:focus-visible figure.thumbnail-zoom--roadmap-mobile img {
+  transform: translateX(-5%) scale(1.25);
+}
+
+.index-list > a:hover figure.thumbnail-zoom--online-admin img,
+.index-list > a:focus-visible figure.thumbnail-zoom--online-admin img {
+  transform: scale(1.39);
 }
 
 html[data-theme="dark"] .index-list figure.transparent-project-thumb img {

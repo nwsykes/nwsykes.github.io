@@ -5,14 +5,16 @@
 .hero-meta {
   display: flex;
   justify-content: center;
-  align-items: center;
-  align-self: start;
-  margin-top: 42px;
+  align-items: stretch;
+  align-self: stretch;
+  margin-top: 0;
 }
 
 .hero-portrait {
-  width: 173px;
-  height: var(--hero-title-height, 224px);
+  width: 260px;
+  height: 100%;
+  min-height: 370px;
+  max-height: 430px;
   margin: 0;
   overflow: hidden;
   background: var(--soft);
@@ -68,6 +70,8 @@ html[data-theme="dark"] .hero-portrait img {
 
   .hero-portrait {
     width: min(42vw, 156px);
+    min-height: 0;
+    max-height: none;
     height: auto;
     aspect-ratio: 173 / 224;
   }
