@@ -45,6 +45,25 @@
   object-fit: contain;
 }
 
+.index-list figure.thumbnail-zoom img {
+  transform: scale(1.14);
+  transform-origin: center;
+}
+
+.index-list figure.thumbnail-zoom--roadmap img {
+  transform: scale(1.2);
+}
+
+.index-list > a:hover figure.thumbnail-zoom img,
+.index-list > a:focus-visible figure.thumbnail-zoom img {
+  transform: scale(1.19);
+}
+
+.index-list > a:hover figure.thumbnail-zoom--roadmap img,
+.index-list > a:focus-visible figure.thumbnail-zoom--roadmap img {
+  transform: scale(1.25);
+}
+
 html[data-theme="dark"] .index-list figure.transparent-project-thumb img {
   filter: none;
 }

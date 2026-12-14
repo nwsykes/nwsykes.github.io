@@ -187,18 +187,22 @@ html[data-theme="dark"] .sunday-sketches-page .project-samples-stack img {
 }
 
 .suggested-story {
-  padding-top: 20px;
+  padding-top: 0;
   padding-bottom: 96px;
   border-bottom: 1px solid var(--ink);
 }
 
 .suggested-chapter {
   display: grid;
-  grid-template-columns: minmax(300px, .82fr) minmax(520px, 1.18fr);
+  grid-template-columns: minmax(300px, .66fr) minmax(640px, 1.34fr);
   gap: clamp(46px, 7vw, 110px);
   align-items: center;
   padding: 72px 0 82px;
   border-top: 1px solid var(--line);
+}
+
+.suggested-chapter:first-child {
+  border-top: 0;
 }
 
 .suggested-chapter-copy {
@@ -239,7 +243,7 @@ html[data-theme="dark"] .sunday-sketches-page .project-samples-stack img {
 .suggested-chapter-visual {
   grid-column: 2;
   margin: 0;
-  padding: clamp(14px, 2vw, 28px);
+  padding: 0;
   overflow: hidden;
   background: #fff;
 }
@@ -264,8 +268,360 @@ html[data-theme="dark"] .suggested-chapter-visual img {
 
 @media (max-width: 980px) {
   .suggested-chapter {
-    grid-template-columns: minmax(240px, .82fr) minmax(380px, 1.18fr);
+    grid-template-columns: minmax(240px, .72fr) minmax(420px, 1.28fr);
     gap: 36px;
+  }
+}
+
+/* Manager Effectiveness mirrors the original page's large-card editorial
+   sequence while retaining the current site's type and navigation system. */
+.manager-effectiveness-page .project-hero {
+  padding-bottom: 44px;
+}
+
+.manager-cover {
+  width: min(900px, calc(100% - 64px));
+  margin: 8px auto 0;
+  background: transparent;
+}
+
+.manager-cover img,
+html[data-theme="dark"] .manager-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.manager-editorial {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.manager-copy-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, .7fr) minmax(480px, 1.3fr);
+  column-gap: clamp(50px, 8vw, 130px);
+  align-items: start;
+  padding: 66px 0 72px;
+  border-top: 1px solid var(--line);
+}
+
+.manager-copy-heading {
+  grid-column: 1;
+}
+
+.manager-copy-heading span {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .09em;
+}
+
+.manager-copy-heading h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(26px, 2.8vw, 44px);
+  font-weight: 900;
+  line-height: .98;
+  letter-spacing: -.035em;
+}
+
+.manager-copy-body {
+  grid-column: 2;
+  color: var(--muted);
+  font-family: Georgia, serif;
+  font-size: clamp(17px, 1.35vw, 21px);
+  line-height: 1.55;
+}
+
+.manager-copy-body p {
+  margin: 0 0 1.05em;
+}
+
+.manager-copy-body p:last-child {
+  margin-bottom: 0;
+}
+
+.manager-copy-body ul {
+  margin: 1.2em 0;
+  padding-left: 1.1em;
+}
+
+.manager-purpose,
+.manager-card-set {
+  margin: 0 auto;
+  background: #fff;
+}
+
+.manager-purpose {
+  width: min(850px, 100%);
+  margin-top: 4px;
+  margin-bottom: 72px;
+}
+
+.manager-card-set {
+  width: 100%;
+  padding: 18px;
+}
+
+.manager-purpose img,
+.manager-card-set img,
+html[data-theme="dark"] .manager-purpose img,
+html[data-theme="dark"] .manager-card-set img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+/* The early product pages follow the stronger editorial rhythm of the
+   original portfolio: paired context, a large workflow visual, then proof. */
+.legacy-editorial {
+  padding-top: 56px;
+  padding-bottom: 104px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.legacy-intro {
+  display: grid;
+  grid-template-columns: minmax(320px, .78fr) minmax(560px, 1.22fr);
+  gap: clamp(52px, 7vw, 112px);
+  align-items: center;
+  padding: 22px 0 76px;
+}
+
+.legacy-intro--media-first {
+  grid-template-columns: minmax(500px, 1.05fr) minmax(390px, .95fr);
+}
+
+.legacy-intro--media-first .legacy-intro-media {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.legacy-intro--media-first .legacy-intro-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.legacy-intro-media {
+  margin: 0;
+  background: transparent;
+}
+
+.legacy-intro-media img,
+html[data-theme="dark"] .legacy-intro-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.legacy-number {
+  display: block;
+  margin-bottom: 20px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .09em;
+}
+
+.legacy-intro-copy h2,
+.legacy-video-split h2,
+.fink-story h2 {
+  margin: 0 0 24px;
+  font-family: var(--display);
+  font-size: clamp(28px, 2.6vw, 42px);
+  font-weight: 900;
+  line-height: .98;
+  letter-spacing: -.035em;
+}
+
+.legacy-intro-copy p,
+.legacy-video-split p,
+.fink-story p {
+  margin: 0 0 1.05em;
+  color: var(--muted);
+  font-family: Georgia, serif;
+  font-size: clamp(17px, 1.28vw, 21px);
+  line-height: 1.52;
+}
+
+.legacy-intro-copy p:last-child,
+.legacy-video-split p:last-child,
+.fink-story p:last-child {
+  margin-bottom: 0;
+}
+
+.legacy-wide-visual {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.legacy-wide-visual img,
+html[data-theme="dark"] .legacy-wide-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.legacy-wide-visual--voice {
+  margin-top: 12px;
+}
+
+.legacy-video-split {
+  display: grid;
+  grid-template-columns: minmax(560px, 1.42fr) minmax(300px, .58fr);
+  gap: clamp(44px, 6vw, 90px);
+  align-items: start;
+  padding-top: 76px;
+}
+
+.legacy-video-split article {
+  padding-top: 4px;
+}
+
+.fink-editorial {
+  padding-top: 56px;
+  padding-bottom: 104px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.fink-wordmark {
+  width: min(520px, 68%);
+  margin: 0 auto 34px;
+  background: #fff;
+}
+
+.fink-art-panel {
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.fink-wordmark img,
+.fink-art-panel img,
+html[data-theme="dark"] .fink-wordmark img,
+html[data-theme="dark"] .fink-art-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.fink-story {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 58px 0 66px;
+  text-align: center;
+}
+
+.fink-story .legacy-number {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 760px) {
+  .manager-effectiveness-page .project-hero {
+    padding-bottom: 34px;
+  }
+
+  .manager-cover {
+    width: calc(100% - 32px);
+    margin-top: 0;
+  }
+
+  .manager-editorial {
+    padding-top: 30px;
+    padding-bottom: 60px;
+  }
+
+  .manager-copy-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 48px 0 54px;
+  }
+
+  .manager-copy-heading,
+  .manager-copy-body {
+    grid-column: 1;
+  }
+
+  .manager-copy-heading h2 {
+    font-size: 30px;
+  }
+
+  .manager-copy-body {
+    font-size: 18px;
+  }
+
+  .manager-purpose {
+    margin-bottom: 48px;
+  }
+
+  .manager-card-set {
+    padding: 8px;
+  }
+
+  .legacy-editorial,
+  .fink-editorial {
+    padding-top: 36px;
+    padding-bottom: 68px;
+  }
+
+  .legacy-intro,
+  .legacy-intro--media-first {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 12px 0 52px;
+  }
+
+  .legacy-intro--media-first .legacy-intro-copy,
+  .legacy-intro--media-first .legacy-intro-media {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .legacy-intro--media-first .legacy-intro-media {
+    grid-row: 1;
+  }
+
+  .legacy-intro--media-first .legacy-intro-copy {
+    grid-row: 2;
+  }
+
+  .legacy-video-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 54px;
+  }
+
+  .legacy-intro-copy h2,
+  .legacy-video-split h2,
+  .fink-story h2 {
+    font-size: 30px;
+  }
+
+  .fink-wordmark {
+    width: min(440px, 82%);
+    margin-bottom: 22px;
+  }
+
+  .fink-story {
+    padding: 42px 0 48px;
+    text-align: left;
   }
 }
 
@@ -296,7 +652,7 @@ html[data-theme="dark"] .suggested-chapter-visual img {
   .suggested-chapter--reverse .suggested-chapter-visual {
     grid-column: 1;
     grid-row: 2;
-    padding: 12px;
+    padding: 0;
   }
 
   .suggested-chapter-number {
