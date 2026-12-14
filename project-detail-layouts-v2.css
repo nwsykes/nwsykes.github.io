@@ -180,6 +180,139 @@ html[data-theme="dark"] .sunday-sketches-page .project-samples-stack img {
   border-bottom: 1px solid var(--ink);
 }
 
+/* Suggested Items keeps the site's system while restoring the original
+   story → relevant visual → next story pacing. */
+.suggested-items-page .project-hero {
+  padding-bottom: 52px;
+}
+
+.suggested-story {
+  padding-top: 20px;
+  padding-bottom: 96px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.suggested-chapter {
+  display: grid;
+  grid-template-columns: minmax(300px, .82fr) minmax(520px, 1.18fr);
+  gap: clamp(46px, 7vw, 110px);
+  align-items: center;
+  padding: 72px 0 82px;
+  border-top: 1px solid var(--line);
+}
+
+.suggested-chapter-copy {
+  grid-column: 1;
+  max-width: 560px;
+}
+
+.suggested-chapter-number {
+  display: block;
+  margin-bottom: 24px;
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .09em;
+}
+
+.suggested-chapter h2 {
+  margin: 0 0 24px;
+  font-family: var(--display);
+  font-size: clamp(24px, 2.3vw, 38px);
+  font-weight: 900;
+  line-height: .98;
+  letter-spacing: -.035em;
+}
+
+.suggested-chapter p {
+  margin: 0 0 1.05em;
+  color: var(--muted);
+  font-family: Georgia, serif;
+  font-size: clamp(17px, 1.35vw, 21px);
+  line-height: 1.55;
+}
+
+.suggested-chapter p:last-child {
+  margin-bottom: 0;
+}
+
+.suggested-chapter-visual {
+  grid-column: 2;
+  margin: 0;
+  padding: clamp(14px, 2vw, 28px);
+  overflow: hidden;
+  background: #fff;
+}
+
+.suggested-chapter-visual img,
+html[data-theme="dark"] .suggested-chapter-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.suggested-chapter--reverse .suggested-chapter-copy {
+  grid-column: 2;
+}
+
+.suggested-chapter--reverse .suggested-chapter-visual {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+@media (max-width: 980px) {
+  .suggested-chapter {
+    grid-template-columns: minmax(240px, .82fr) minmax(380px, 1.18fr);
+    gap: 36px;
+  }
+}
+
+@media (max-width: 760px) {
+  .suggested-items-page .project-hero {
+    padding-bottom: 34px;
+  }
+
+  .suggested-story {
+    padding-top: 8px;
+    padding-bottom: 58px;
+  }
+
+  .suggested-chapter,
+  .suggested-chapter--reverse {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 50px 0 58px;
+  }
+
+  .suggested-chapter-copy,
+  .suggested-chapter--reverse .suggested-chapter-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .suggested-chapter-visual,
+  .suggested-chapter--reverse .suggested-chapter-visual {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 12px;
+  }
+
+  .suggested-chapter-number {
+    margin-bottom: 16px;
+  }
+
+  .suggested-chapter h2 {
+    margin-bottom: 18px;
+    font-size: 28px;
+  }
+
+  .suggested-chapter p {
+    font-size: 18px;
+  }
+}
+
 .object-timeline-intro {
   padding-bottom: 30px;
 }

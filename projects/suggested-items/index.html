@@ -18,9 +18,9 @@
     <link rel="stylesheet" href="../../styles.css" />
 <link rel="stylesheet" href="../../content-refresh.css?v=header-instagram-v1" />
     <link rel="stylesheet" href="../../project-detail.css?v=project-summary-sans-v1" />
-    <link rel="stylesheet" href="../../project-detail-layouts-v2.css?v=layout-v6" />
+    <link rel="stylesheet" href="../../project-detail-layouts-v2.css?v=suggested-editorial-v1" />
   </head>
-  <body>
+  <body class="suggested-items-page">
     <header class="site-header shell">
       <a class="monogram" href="../../#top" aria-label="Nick Sykes, home">NICK SYKES</a>
       <nav aria-label="Portfolio sections">
@@ -52,22 +52,36 @@
         <p class="project-summary">The path that led to one of our first commercially successful machine-learning projects.</p>
       </section>
 
+      <section class="suggested-story shell" aria-label="Project story">
+        <article class="suggested-chapter">
+          <div class="suggested-chapter-copy">
+            <span class="suggested-chapter-number">01</span>
+            <h2>A Popularity-Based Engine</h2>
+            <p>I’m proud to have led, designed, and built one of the first commercially successful machine-learning projects in our company. Beginning in 2017, we used estimate data from across North America to predict line items and built a popularity-based engine.</p>
+            <p>We determined the most common items for states and provinces based on loss type and rooms being worked on. Our first market iteration offered those items as suggestions before a user even searched a price list.</p>
+          </div>
+          <figure class="suggested-chapter-visual suggested-chapter-visual--graph"><img src="../../assets/suggested-items-engine.png" alt="A graph database connecting estimate projects with commonly used line items" /></figure>
+        </article>
 
-      <figure class="project-cover shell"><img src="https://cdn.myportfolio.com/e2cc5b27-9f9e-4849-a78f-b06395dbbbc8/97e1764f-d9f3-4685-b9fb-da10f39eeffb_rwc_0x85x2701x1522x1280.png?h=670569b16e5d455639efd1e66216baa3" alt="Suggested Items" /></figure>
+        <article class="suggested-chapter suggested-chapter--reverse">
+          <div class="suggested-chapter-copy">
+            <span class="suggested-chapter-number">02</span>
+            <h2>A Leap Forward</h2>
+            <p>The feature helped a younger, less experienced workforce build estimates with minimal training. Estimates created with the feature also required fewer corrections and less expensive review from construction experts.</p>
+            <p>We moved quickly through additional iterations, adding filters by work type, simple attribute hints, and continued refinements that made the recommendations more accurate and useful.</p>
+          </div>
+          <figure class="suggested-chapter-visual"><img loading="lazy" src="../../assets/suggested-items-filters.png" alt="Suggested Items mobile interface before and after filtering recommendations to painting work" /></figure>
+        </article>
 
-
-      <section class="project-story shell" aria-label="Project story">
-        <article class="project-section"><span>01</span><h2>A popularity-based engine</h2><div><p>I’m proud to have led, designed, and built one of the first commercially successful machine-learning projects in our company. Beginning in 2017, we used estimate data from across North America to predict line items and built a popularity-based engine.</p><p>We accurately determined common items for states and provinces based on loss type and rooms being worked on. Our first market iteration offered those items as suggestions before a user even searched a price list.</p></div></article>
-<article class="project-section"><span>02</span><h2>A leap forward</h2><div><p>The feature helped a younger, less experienced workforce build estimates with minimal training. Estimates created with the feature also required fewer corrections and less expensive review from construction experts.</p><p>We added filters by work type, hints that improved accuracy, and continued refining the engine’s recommendations.</p></div></article>
-<article class="project-section"><span>03</span><h2>Recommendations in context</h2><div><p>Eventually the engine could evaluate items already in a room and make more meaningful recommendations based on location, room type, loss type, and the work already entered.</p><p>Our final iteration introduced a subtle bottom sheet whenever an item was added. Enter carpet and the system recommends carpet pad; enter carpet pad and it suggests baseboard—the process continues until the estimate is complete.</p></div></article>
-      </section>
-
-      <section class="project-gallery shell" aria-label="Selected project imagery">
-        <figure><img loading="lazy" src="https://cdn.myportfolio.com/e2cc5b27-9f9e-4849-a78f-b06395dbbbc8/9f087733-af00-4d4f-ba91-eb1eedbcf1e5_rw_1920.png?h=6060e9c0bdb52bbcb7f9dbfe129d9f94" alt="Suggested Items project image 1" /></figure>
-<figure><img loading="lazy" src="https://cdn.myportfolio.com/e2cc5b27-9f9e-4849-a78f-b06395dbbbc8/c3ae5693-ea47-436f-9919-ea427e394d91_rw_1920.png?h=a5db8084edafd5329a5aa700492642af" alt="Suggested Items project image 2" /></figure>
-<figure><img loading="lazy" src="https://cdn.myportfolio.com/e2cc5b27-9f9e-4849-a78f-b06395dbbbc8/0e7333e1-dcac-4f04-9e10-a6378d3bb535_rw_1920.png?h=3be4f51bd9b213750c1950ebda018693" alt="Suggested Items project image 3" /></figure>
-<figure><img loading="lazy" src="https://cdn.myportfolio.com/e2cc5b27-9f9e-4849-a78f-b06395dbbbc8/867afc23-73e7-42b6-bbaa-15eb183f9f02_rw_1920.png?h=85226aa1eee13c1584e74d081f09acf4" alt="Suggested Items project image 4" /></figure>
-<figure><img loading="lazy" src="https://cdn.myportfolio.com/e2cc5b27-9f9e-4849-a78f-b06395dbbbc8/55bff100-e853-4916-bcc5-69fdfb0d497c_rw_1920.png?h=db01b2a99514a8cf6fa7c387281796d8" alt="Suggested Items project image 5" /></figure>
+        <article class="suggested-chapter">
+          <div class="suggested-chapter-copy">
+            <span class="suggested-chapter-number">03</span>
+            <h2>Recommendations In Context</h2>
+            <p>Eventually the engine could evaluate items already in a room and make more meaningful recommendations based on location, room type, loss type, and the work already entered.</p>
+            <p>Our final iteration introduced a subtle bottom sheet whenever an item was added. Enter carpet and the system recommends carpet pad; enter carpet pad and it suggests baseboard—the process continues until the estimate is complete.</p>
+          </div>
+          <figure class="suggested-chapter-visual"><img loading="lazy" src="../../assets/suggested-items-context.png" alt="Suggested Items mobile interface presenting contextual recommendations in a bottom sheet" /></figure>
+        </article>
       </section>
     </main>
 
