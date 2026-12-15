@@ -429,8 +429,8 @@ html[data-theme="dark"] .manager-card-set img {
   transform-origin: center;
 }
 
-/* Online Admin follows the original portfolio's wordmark → context → large
-   product-system sequence, with each capability kept beside its UI. */
+/* Online Admin follows a context → device → product-system sequence, with
+   each capability kept beside its UI. */
 .online-admin-page .project-hero {
   padding-bottom: 44px;
 }
@@ -442,58 +442,22 @@ html[data-theme="dark"] .manager-card-set img {
 }
 
 .admin-intro {
-  display: grid;
-  grid-template-columns: minmax(280px, .72fr) minmax(560px, 1.28fr);
-  gap: clamp(54px, 8vw, 126px);
-  align-items: start;
+  display: block;
 }
 
-.admin-wordmark,
 .admin-sign-in,
 .admin-feature figure {
   margin: 0;
   background: transparent;
 }
 
-.admin-wordmark {
-  position: relative;
-  display: grid;
-  width: fit-content;
-  padding-top: 12px;
-  font-family: var(--display);
-  font-style: italic;
-  font-weight: 900;
-  line-height: .72;
-  letter-spacing: -.07em;
-  text-transform: uppercase;
+.admin-intro article {
+  width: min(840px, 100%);
+  margin-left: auto;
 }
 
-.admin-wordmark span {
-  color: #354b60;
-  font-size: clamp(46px, 5vw, 72px);
-}
-
-.admin-wordmark strong {
-  position: relative;
-  z-index: 1;
-  color: #08a0c2;
-  font-size: clamp(46px, 5vw, 72px);
-}
-
-.admin-wordmark i {
-  position: absolute;
-  right: -54px;
-  bottom: -5px;
-  color: color-mix(in srgb, var(--muted) 13%, transparent);
-  font-size: clamp(92px, 9vw, 132px);
-  font-style: normal;
-  line-height: .7;
-}
-
-.admin-wordmark img,
 .admin-sign-in img,
 .admin-feature img,
-html[data-theme="dark"] .admin-wordmark img,
 html[data-theme="dark"] .admin-sign-in img,
 html[data-theme="dark"] .admin-feature img {
   display: block;
@@ -528,22 +492,8 @@ html[data-theme="dark"] .admin-feature img {
 }
 
 .admin-sign-in {
-  width: min(1120px, 96%);
-  margin: 68px auto 76px;
-}
-
-.admin-sign-in-dark {
-  display: none !important;
-}
-
-html[data-theme="dark"] .admin-sign-in-light {
-  display: none;
-}
-
-html[data-theme="dark"] .admin-sign-in-dark {
-  display: block !important;
-  transform: scale(1.16);
-  transform-origin: center;
+  width: min(1040px, 92%);
+  margin: 56px auto 74px;
 }
 
 .admin-features {
@@ -580,6 +530,19 @@ html[data-theme="dark"] .admin-sign-in-dark {
 
 .admin-feature figure {
   overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 18px 52px color-mix(in srgb, var(--ink) 12%, transparent);
+}
+
+html[data-theme="dark"] .admin-feature img {
+  filter: invert(1) hue-rotate(180deg) brightness(1.08) contrast(.96);
+  mix-blend-mode: screen;
+}
+
+html[data-theme="dark"] .admin-feature figure {
+  border-color: transparent;
+  box-shadow: none;
 }
 
 .legacy-intro--media-first .legacy-intro-media {
@@ -784,15 +747,9 @@ html[data-theme="dark"] .fink-art-panel img {
     padding-bottom: 68px;
   }
 
-  .admin-intro,
   .admin-feature {
     grid-template-columns: 1fr;
     gap: 30px;
-  }
-
-  .admin-wordmark {
-    width: min(430px, 82%);
-    padding-top: 0;
   }
 
   .admin-sign-in {
