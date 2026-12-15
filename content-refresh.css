@@ -723,6 +723,40 @@ html[data-theme="dark"] .education-entry img {
   }
 }
 
+/* Reciprocal link hover system: ink links turn blue; blue links turn ink. */
+a {
+  transition: color .2s ease;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--accent);
+}
+
+.project-back:hover,
+.project-back:focus-visible,
+.video-back:hover,
+.video-back:focus-visible,
+.education-summary > a:hover,
+.education-summary > a:focus-visible,
+.connect-links a:hover,
+.connect-links a:focus-visible,
+.patent-link:not(.patent-link--quiet):hover,
+.patent-link:not(.patent-link--quiet):focus-visible,
+.mobile-section-nav a.is-active:hover,
+.mobile-section-nav a.is-active:focus-visible,
+.index-more:hover,
+.index-more:focus-visible {
+  color: var(--ink);
+}
+
+.resume-viewer-download:hover,
+.resume-viewer-download:focus-visible {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+
 /* Use the same Material Symbols family and optical weight as the header tools. */
 .index-list i {
   font-size: 0;
