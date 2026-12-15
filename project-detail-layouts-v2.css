@@ -442,7 +442,11 @@ html[data-theme="dark"] .manager-card-set img {
 }
 
 .admin-intro {
-  display: block;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(320px, .7fr);
+  gap: clamp(38px, 5vw, 78px);
+  align-items: start;
+  margin-bottom: 84px;
 }
 
 .admin-sign-in,
@@ -452,8 +456,9 @@ html[data-theme="dark"] .manager-card-set img {
 }
 
 .admin-intro article {
-  width: min(840px, 100%);
-  margin-left: auto;
+  grid-column: 2;
+  min-width: 0;
+  padding-top: 8px;
 }
 
 .admin-sign-in img,
@@ -492,8 +497,10 @@ html[data-theme="dark"] .admin-feature img {
 }
 
 .admin-sign-in {
-  width: min(1040px, 92%);
-  margin: 56px auto 74px;
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  align-self: start;
 }
 
 .admin-features {
@@ -747,14 +754,29 @@ html[data-theme="dark"] .fink-art-panel img {
     padding-bottom: 68px;
   }
 
-  .admin-feature {
+  .admin-intro {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 34px;
+    margin-bottom: 54px;
+  }
+
+  .admin-intro article,
+  .admin-sign-in {
+    grid-column: 1;
   }
 
   .admin-sign-in {
-    width: 100%;
-    margin: 46px auto 54px;
+    grid-row: 1;
+  }
+
+  .admin-intro article {
+    grid-row: 2;
+    padding-top: 0;
+  }
+
+  .admin-feature {
+    grid-template-columns: 1fr;
+    gap: 30px;
   }
 
   .admin-features {
