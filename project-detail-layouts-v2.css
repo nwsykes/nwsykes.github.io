@@ -245,7 +245,7 @@ html[data-theme="dark"] .sunday-sketches-page .project-samples-stack img {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background: #fff;
+  background: transparent;
 }
 
 .suggested-chapter-visual img,
@@ -364,7 +364,7 @@ html[data-theme="dark"] .manager-cover img {
 .manager-purpose,
 .manager-card-set {
   margin: 0 auto;
-  background: #fff;
+  background: transparent;
 }
 
 .manager-purpose {
@@ -606,7 +606,7 @@ html[data-theme="dark"] .legacy-intro-media img {
   margin: 0;
   padding: 0;
   overflow: hidden;
-  background: #fff;
+  background: transparent;
 }
 
 .legacy-wide-visual img,
@@ -643,24 +643,39 @@ html[data-theme="dark"] .legacy-wide-visual img {
 .fink-wordmark {
   width: min(520px, 68%);
   margin: 0 auto 34px;
-  background: #fff;
+  background: transparent;
 }
 
 .fink-art-panel {
   margin: 0;
   overflow: hidden;
-  background: #fff;
+  background: transparent;
 }
 
 .fink-wordmark img,
 .fink-art-panel img,
-html[data-theme="dark"] .fink-wordmark img,
 html[data-theme="dark"] .fink-art-panel img {
   display: block;
   width: 100%;
   height: auto;
   object-fit: contain;
   filter: none;
+}
+
+html[data-theme="dark"] .fink-wordmark img {
+  filter: invert(1);
+}
+
+.theme-image--dark {
+  display: none !important;
+}
+
+html[data-theme="dark"] .theme-image--light {
+  display: none !important;
+}
+
+html[data-theme="dark"] .theme-image--dark {
+  display: block !important;
 }
 
 .fink-story {
