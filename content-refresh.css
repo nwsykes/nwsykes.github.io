@@ -502,7 +502,7 @@ html[data-theme="dark"] .education-entry img {
   }
 
   .site-header nav {
-    gap: 15px;
+    gap: 28px;
   }
 
   .site-header nav a:last-child {
@@ -609,6 +609,26 @@ html[data-theme="dark"] .education-entry img {
   }
 }
 
+@media (min-width: 621px) and (max-width: 900px) {
+  .patent-index {
+    column-gap: 34px;
+    padding: 28px 8px 0;
+  }
+
+  .patent-index > a {
+    grid-template-rows: auto auto 4.2em auto auto;
+  }
+
+  .patent-index strong {
+    min-height: 4.2em;
+    display: -webkit-box;
+    overflow: hidden;
+    line-height: 1.05;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+  }
+}
+
 @media (max-width: 620px) {
   body {
     padding-bottom: 76px;
@@ -709,6 +729,38 @@ html[data-theme="dark"] .education-entry img {
 
   .resume-copy dl > div {
     grid-template-columns: 74px 1fr;
+  }
+
+  .resume-grid {
+    row-gap: 24px;
+  }
+
+  .resume-copy {
+    display: contents;
+  }
+
+  .resume-copy > p {
+    order: 1;
+    margin-bottom: 20px;
+  }
+
+  .resume-proof {
+    order: 2;
+    margin: 0 0 8px;
+  }
+
+  .resume-actions {
+    order: 3;
+    margin: 0;
+  }
+
+  .resume-sheet {
+    order: 4;
+    margin: 0 0 12px;
+  }
+
+  .resume-copy dl {
+    order: 5;
   }
 
   .resume-proof {

@@ -161,6 +161,10 @@
     grid-row: 1 / span 2;
   }
 
+  .object-recognition-page .object-timeline-marker::before {
+    top: var(--timeline-title-y);
+  }
+
   .object-recognition-page .object-timeline-row:first-of-type .object-timeline-marker::before {
     top: var(--timeline-title-y);
   }
