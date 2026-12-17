@@ -622,6 +622,18 @@ html[data-theme="dark"] .legacy-wide-visual img {
   margin-top: 12px;
 }
 
+.legacy-wide-visual--laser {
+  border-radius: 16px;
+  background: #fff;
+}
+
+.legacy-wide-visual--laser img,
+html[data-theme="dark"] .legacy-wide-visual--laser img {
+  width: 103.5%;
+  max-width: none;
+  margin: -1.35% 0 -.85% -1.75%;
+}
+
 .legacy-video-split {
   display: grid;
   grid-template-columns: minmax(560px, 1.42fr) minmax(300px, .58fr);
