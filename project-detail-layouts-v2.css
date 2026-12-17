@@ -623,15 +623,20 @@ html[data-theme="dark"] .legacy-wide-visual img {
 }
 
 .legacy-wide-visual--laser {
-  border-radius: 16px;
-  background: #fff;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.3vw, 22px);
+  overflow: visible;
+  border-radius: 0;
+  background: transparent;
 }
 
 .legacy-wide-visual--laser img,
 html[data-theme="dark"] .legacy-wide-visual--laser img {
-  width: 103.5%;
-  max-width: none;
-  margin: -1.35% 0 -.85% -1.75%;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  border-radius: 0;
 }
 
 .legacy-video-split {
@@ -659,9 +664,29 @@ html[data-theme="dark"] .legacy-wide-visual--laser img {
 }
 
 .fink-art-panel {
+  position: relative;
   margin: 0;
   overflow: hidden;
   background: transparent;
+}
+
+html[data-theme="dark"] .fink-art-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+
+html[data-theme="dark"] .fink-art-panel--one::after {
+  background-image: url("assets/fink-section-one-transparent-v2.png"), url("assets/fink-section-one-transparent-v2.png"), url("assets/fink-section-one-transparent-v2.png"), url("assets/fink-section-one-transparent-v2.png"), url("assets/fink-section-one-transparent-v2.png");
+}
+
+html[data-theme="dark"] .fink-art-panel--two::after {
+  background-image: url("assets/fink-section-two-transparent-v2.png"), url("assets/fink-section-two-transparent-v2.png"), url("assets/fink-section-two-transparent-v2.png"), url("assets/fink-section-two-transparent-v2.png"), url("assets/fink-section-two-transparent-v2.png");
 }
 
 .fink-wordmark img,
@@ -702,6 +727,11 @@ html[data-theme="dark"] .theme-image--dark {
 }
 
 @media (max-width: 760px) {
+  .legacy-wide-visual--laser {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
   .manager-effectiveness-page .project-hero {
     padding-bottom: 34px;
   }
