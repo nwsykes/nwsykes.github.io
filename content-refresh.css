@@ -650,9 +650,9 @@ html[data-theme="dark"] .education-entry img {
   }
 
   .index-list.patent-index > a {
-    min-height: 230px;
+    min-height: 242px;
     grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-rows: auto 4.2em auto auto;
+    grid-template-rows: auto 5em auto auto;
     gap: 10px 16px;
     align-content: start;
     align-items: start;
@@ -672,7 +672,7 @@ html[data-theme="dark"] .education-entry img {
   .index-list.patent-index strong {
     grid-column: 1 / -1;
     grid-row: 2;
-    height: 4.2em;
+    height: 4.35em;
     min-height: 0;
     margin: 0;
     display: -webkit-box;
