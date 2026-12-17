@@ -503,6 +503,7 @@ html[data-theme="dark"] .education-entry img {
 
   .site-header nav {
     gap: 28px;
+    padding-inline: 16px 2px;
   }
 
   .site-header nav a:last-child {
@@ -607,25 +608,89 @@ html[data-theme="dark"] .education-entry img {
     grid-column: 2;
     align-self: end;
   }
+
+  .resume-grid {
+    row-gap: 24px;
+  }
+
+  .resume-copy {
+    display: contents;
+  }
+
+  .resume-copy > p {
+    order: 1;
+    margin-bottom: 20px;
+  }
+
+  .resume-proof {
+    order: 2;
+    margin: 0 0 8px;
+  }
+
+  .resume-actions {
+    order: 3;
+    margin: 0;
+  }
+
+  .resume-sheet {
+    order: 4;
+    margin: 0 0 12px;
+  }
+
+  .resume-copy dl {
+    order: 5;
+  }
 }
 
 @media (min-width: 621px) and (max-width: 900px) {
-  .patent-index {
-    column-gap: 34px;
-    padding: 28px 8px 0;
+  .index-list.patent-index {
+    column-gap: 42px;
+    row-gap: 56px;
+    padding: 32px 14px 0;
   }
 
-  .patent-index > a {
-    grid-template-rows: auto auto 4.2em auto auto;
+  .index-list.patent-index > a {
+    min-height: 230px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto 4.2em auto auto;
+    gap: 10px 16px;
+    align-content: start;
+    align-items: start;
   }
 
-  .patent-index strong {
-    min-height: 4.2em;
+  .index-list.patent-index .num {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+  }
+
+  .index-list.patent-index time {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .index-list.patent-index strong {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    height: 4.2em;
+    min-height: 0;
+    margin: 0;
     display: -webkit-box;
     overflow: hidden;
     line-height: 1.05;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 4;
+  }
+
+  .index-list.patent-index > a > .patent-application {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin: 0;
+  }
+
+  .index-list.patent-index > a > .patent-descriptor {
+    grid-column: 1 / -1;
+    grid-row: 4;
   }
 }
 
@@ -729,38 +794,6 @@ html[data-theme="dark"] .education-entry img {
 
   .resume-copy dl > div {
     grid-template-columns: 74px 1fr;
-  }
-
-  .resume-grid {
-    row-gap: 24px;
-  }
-
-  .resume-copy {
-    display: contents;
-  }
-
-  .resume-copy > p {
-    order: 1;
-    margin-bottom: 20px;
-  }
-
-  .resume-proof {
-    order: 2;
-    margin: 0 0 8px;
-  }
-
-  .resume-actions {
-    order: 3;
-    margin: 0;
-  }
-
-  .resume-sheet {
-    order: 4;
-    margin: 0 0 12px;
-  }
-
-  .resume-copy dl {
-    order: 5;
   }
 
   .resume-proof {
@@ -890,6 +923,12 @@ html[data-theme="dark"] .index-list img.insights-list-thumb {
 .index-list figure.transparent-preview {
   background: transparent;
   box-shadow: none;
+}
+
+.index-list figure.thumbnail-surface-white,
+html[data-theme="dark"] .index-list figure.thumbnail-surface-white {
+  padding: 8px;
+  background: #fff;
 }
 
 .index-list figure.transparent-preview img {
