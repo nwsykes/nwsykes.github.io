@@ -151,6 +151,18 @@
   color: var(--ink);
 }
 
+.video-description .jump-link {
+  display: inline;
+  font-size: inherit;
+  font-weight: 700;
+  letter-spacing: inherit;
+  text-transform: none;
+}
+
+.video-block[id] {
+  scroll-margin-top: 96px;
+}
+
 @media (max-width: 900px) {
   .video-hero {
     padding-top: 38px;
