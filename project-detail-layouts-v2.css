@@ -134,6 +134,10 @@
   margin-bottom: 24px;
 }
 
+.sunday-sketches-page .project-samples-year + .project-samples-year {
+  margin-top: 56px;
+}
+
 .sunday-sketches-page .project-editorial-copy h2,
 .sunday-sketches-page .project-samples-heading h2 {
   font-size: 22px;
@@ -159,6 +163,21 @@
 }
 
 .sunday-sketches-page .project-samples-stack figure {
+  background: #fff;
+}
+
+.sunday-sketches-page .project-samples-stack--tiles .project-samples-sheet {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px;
+  aspect-ratio: 2 / 1;
+  background: #111;
+}
+
+.sunday-sketches-page .project-samples-stack--tiles img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
   background: #fff;
 }
 
