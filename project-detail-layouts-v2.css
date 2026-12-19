@@ -113,8 +113,8 @@
 .sunday-sketches-page .sunday-cover-image {
   display: block;
   width: 100%;
-  aspect-ratio: 1920 / 1204;
-  background: url("./assets/sunday-sketch-header.jpg") center / cover no-repeat;
+  aspect-ratio: 1584 / 993;
+  background: url("./assets/sunday-sketches-newspaper.png") center / cover no-repeat;
 }
 
 .sunday-sketches-page .project-editorial {
