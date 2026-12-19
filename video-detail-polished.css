@@ -136,6 +136,21 @@
   margin-bottom: 0;
 }
 
+.video-description a {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.72em;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px solid currentColor;
+}
+
+.video-description a:hover,
+.video-description a:focus-visible {
+  color: var(--ink);
+}
+
 @media (max-width: 900px) {
   .video-hero {
     padding-top: 38px;
