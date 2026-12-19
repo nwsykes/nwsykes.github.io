@@ -169,14 +169,23 @@
 .sunday-sketches-page .project-samples-stack--tiles .project-samples-sheet {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 2px;
-  aspect-ratio: 2 / 1;
-  background: #111;
+  gap: 0;
+  align-items: stretch;
+  background: #fff;
 }
 
-.sunday-sketches-page .project-samples-stack--tiles img {
+.sunday-sketches-page .project-sample-cell {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(8px, 1.15vw, 18px);
+  background: #fff;
+}
+
+.sunday-sketches-page .project-samples-stack--tiles .project-sample-cell img {
   width: 100%;
-  height: 100%;
+  height: auto;
   object-fit: contain;
   background: #fff;
 }
