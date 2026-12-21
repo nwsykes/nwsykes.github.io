@@ -93,6 +93,10 @@ html[data-theme="dark"] .hero-portrait img {
     text-align: center;
   }
 
+  .hero-positioning {
+    margin-inline: auto;
+  }
+
   .capabilities {
     grid-row: auto;
     justify-content: center;
