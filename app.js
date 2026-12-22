@@ -2,6 +2,7 @@ const root = document.documentElement;
 const toggle = document.querySelector('.theme-toggle');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const signature = document.querySelector('[data-signature-light]');
+const homeJump = document.querySelector('.monogram[href="#top"]');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let signatureRun = 0;
 
@@ -33,6 +34,10 @@ const preferredTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dar
 setTheme(savedTheme || preferredTheme);
 
 reducedMotion.addEventListener('change', () => syncSignature(root.dataset.theme));
+
+homeJump?.addEventListener('click', () => {
+  requestAnimationFrame(() => syncSignature(root.dataset.theme));
+});
 
 toggle.addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
