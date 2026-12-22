@@ -133,7 +133,7 @@ html[data-theme="dark"] .hero-signature img {
   .hero {
     padding-top: 22px;
     padding-bottom: 24px;
-    row-gap: 12px;
+    row-gap: 54px;
   }
 
   .hero-portrait {
@@ -143,6 +143,10 @@ html[data-theme="dark"] .hero-signature img {
   .hero-copy > .eyebrow {
     margin-bottom: 12px;
     font-size: 8px;
+  }
+
+  .hero-copy {
+    position: relative;
   }
 
   .hero-copy h1 {
@@ -166,6 +170,11 @@ html[data-theme="dark"] .hero-signature img {
 
   .hero-signature {
     width: min(58vw, 250px);
-    margin: 6px auto 0;
+    position: absolute;
+    z-index: 2;
+    top: -84px;
+    left: 50%;
+    margin: 0;
+    transform: translateX(-50%);
   }
 }
