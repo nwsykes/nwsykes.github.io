@@ -3,6 +3,7 @@ const toggle = document.querySelector('.theme-toggle');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const signature = document.querySelector('[data-signature-light]');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let signatureRun = 0;
 
 function syncSignature(theme) {
   if (!signature) return;
@@ -11,8 +12,11 @@ function syncSignature(theme) {
   const source = reducedMotion.matches
     ? signature.dataset[dark ? 'signatureDarkStill' : 'signatureLightStill']
     : signature.dataset[dark ? 'signatureDark' : 'signatureLight'];
+  const displaySource = reducedMotion.matches
+    ? source
+    : `${source}?play=${Date.now().toString(36)}-${++signatureRun}`;
 
-  if (source && signature.getAttribute('src') !== source) signature.src = source;
+  if (source && signature.getAttribute('src') !== displaySource) signature.src = displaySource;
 }
 
 function setTheme(theme) {
