@@ -2,7 +2,7 @@ const root = document.documentElement;
 const toggle = document.querySelector('.theme-toggle');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
 const signature = document.querySelector('[data-signature-light]');
-const homeJump = document.querySelector('.monogram[href="#top"]');
+const topJumpLinks = document.querySelectorAll('a[href="#top"]');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let signatureRun = 0;
 
@@ -35,8 +35,10 @@ setTheme(savedTheme || preferredTheme);
 
 reducedMotion.addEventListener('change', () => syncSignature(root.dataset.theme));
 
-homeJump?.addEventListener('click', () => {
-  requestAnimationFrame(() => syncSignature(root.dataset.theme));
+topJumpLinks.forEach((link) => {
+  link.addEventListener('click', () => {
+    requestAnimationFrame(() => syncSignature(root.dataset.theme));
+  });
 });
 
 toggle.addEventListener('click', () => {
