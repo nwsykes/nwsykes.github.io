@@ -70,7 +70,7 @@ html[data-theme="dark"] .hero-portrait img {
 }
 
 html[data-theme="dark"] .hero-signature img {
-  filter: brightness(0) saturate(100%) invert(67%) sepia(39%) saturate(1870%) hue-rotate(189deg) brightness(103%) contrast(102%);
+  filter: none;
 }
 
 @media (max-width: 900px) {
@@ -130,9 +130,42 @@ html[data-theme="dark"] .hero-signature img {
 }
 
 @media (max-width: 520px) {
-  .hero-signature {
-    width: 100%;
+  .hero {
+    padding-top: 22px;
+    padding-bottom: 24px;
+    row-gap: 12px;
+  }
+
+  .hero-portrait {
+    width: min(28vw, 112px);
+  }
+
+  .hero-copy > .eyebrow {
+    margin-bottom: 12px;
+    font-size: 8px;
+  }
+
+  .hero-copy h1 {
+    font-size: 12.4vw;
+    line-height: 0.86;
+  }
+
+  .hero-positioning {
+    margin-top: 12px;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .hero-copy .capabilities {
     margin-top: 14px;
-    margin-bottom: 0;
+  }
+
+  .capabilities span {
+    font-size: 8px;
+  }
+
+  .hero-signature {
+    width: min(58vw, 250px);
+    margin: 6px auto 0;
   }
 }

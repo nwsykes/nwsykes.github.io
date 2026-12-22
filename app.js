@@ -1,6 +1,19 @@
 const root = document.documentElement;
 const toggle = document.querySelector('.theme-toggle');
 const themeMeta = document.querySelector('meta[name="theme-color"]');
+const signature = document.querySelector('[data-signature-light]');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+function syncSignature(theme) {
+  if (!signature) return;
+
+  const dark = theme === 'dark';
+  const source = reducedMotion.matches
+    ? signature.dataset[dark ? 'signatureDarkStill' : 'signatureLightStill']
+    : signature.dataset[dark ? 'signatureDark' : 'signatureLight'];
+
+  if (source && signature.getAttribute('src') !== source) signature.src = source;
+}
 
 function setTheme(theme) {
   root.dataset.theme = theme;
@@ -8,11 +21,14 @@ function setTheme(theme) {
   toggle.setAttribute('aria-pressed', String(dark));
   toggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
   themeMeta.setAttribute('content', dark ? '#111317' : '#ffffff');
+  syncSignature(theme);
 }
 
 const savedTheme = localStorage.getItem('nick-sykes-theme');
 const preferredTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 setTheme(savedTheme || preferredTheme);
+
+reducedMotion.addEventListener('change', () => syncSignature(root.dataset.theme));
 
 toggle.addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
